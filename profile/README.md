@@ -1,4 +1,5 @@
 <div align="center">
+<img src="./tar-wordmark-paper-on-orange.png" width="100%" alt="Texas Aerial Robotics">
 
 # Texas Aerial Robotics
 
