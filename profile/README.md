@@ -2,7 +2,7 @@
   
 
 
-<img src="./tar-wordmark-paper-on-orange.png" width="100%">
+<img src="./TAR_Banner.png" width="100%">
 
 ![Membership](https://img.shields.io/badge/Active%20Members-50%2B-bf5700.svg)
 ![Rank](https://img.shields.io/badge/RAVC%20Competition%20Rank-%231-d3af37.svg)
